@@ -1,11 +1,19 @@
-# ProTech — Dashboard for UCD Football
+# ProTech | UC Davis Football
 
-ProTech is a full-stack athlete performance dashboard for UCD Football. It tracks Force Plate and NordBoard metrics, compares athletes over time, generates AI-written player overviews, and supports photo uploads with server-side cropping.
+ProTech is a full-stack athlete performance dashboard for UCD Football. It tracks Force Plate and NordBord metrics, compares athletes over time, generates AI-written player overviews, and supports photo uploads with server-side cropping.
+
+[Project case study](https://aggiesportsanalytics.com/projects/protech) · [Team repository](https://github.com/AggieSportsAnalytics/ProTech) · [Local setup](#quick-start-local-development)
+
+## My contribution
+
+I worked on a six-person Aggie Sports Analytics team, meeting with coaches and strength staff to define player comparisons. I built React and Chart.js performance charts, added checks for missing test results, and helped validate multi-season roster uploads and player photos in Supabase.
+
+The team built the platform described below. This is my personal copy.
 
 ## Features
 
 - Athlete cards with performance data and year-over-year photos
-- Force Plate and NordBoard metric tracking, charts, and comparisons
+- Force Plate and NordBord metric tracking, charts, and comparisons
 - AI-generated player overviews (Groq LLM, cached in Supabase)
 - Server-side athlete photo cropping via pose detection
 - Supabase authentication with protected recruitment and alumni routes
@@ -98,7 +106,7 @@ npm run preview  # preview production build locally
 ProTech/
 ├── Frontend/ProTech/     # React + Vite app
 │   ├── src/
-│   │   ├── components/   # UI components (ForcePlate, NordBoard, AthleteCard, etc.)
+│   │   ├── components/   # UI components (ForcePlate, NordBord, AthleteCard, etc.)
 │   │   ├── pages/        # Routes (Homepage, Recruitment, Alumni)
 │   │   ├── contexts/     # Auth context
 │   │   └── utils/        # Supabase client, metrics, name formatting
